@@ -1,0 +1,4 @@
+ca_solar.csv filter=lfs diff=lfs merge=lfs -text
+TTS_LBNL_public_file_29-Sep-2025.all.csv filter=lfs diff=lfs merge=lfs -text
+zcta_shapes/* filter=lfs diff=lfs merge=lfs -text
+tl_2023_us_zcta520.zip filter=lfs diff=lfs merge=lfs -text
